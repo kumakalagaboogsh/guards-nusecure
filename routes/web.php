@@ -41,3 +41,7 @@ Route::get('/active', function () {
 Route::get('/exit', function () {
     return view('exit');
 })->name('exit');
+
+Route::get('/exit2', function () {
+    return view('exit2');
+})->name('exit2');
